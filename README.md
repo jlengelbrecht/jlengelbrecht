@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat: afk mcp serve, AFK as an MCP server for the CLI you are in](https://github.com/homelab-0/agent-flow-kit/pull/251) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: packs, someone else&#39;s route rules and leaderboards from git](https://github.com/homelab-0/agent-flow-kit/pull/250) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: hooks, your own commands on AFK&#39;s events](https://github.com/homelab-0/agent-flow-kit/pull/249) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: afk report, a month on your plans](https://github.com/homelab-0/agent-flow-kit/pull/248) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: your own leaderboard (afk bench mine)](https://github.com/homelab-0/agent-flow-kit/pull/247) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat: /second, a read-only review from another vendor](https://github.com/homelab-0/agent-flow-kit/pull/246) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
