@@ -81,11 +81,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 👷 Check out what I'm currently working on
 
+- [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
 - [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops) - Proxmox-native Talos K8s—Flux GitOps, Terraform, Ceph, and multi-VLAN wizardry 🧙‍♂️
 - [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
 - [lumose-health/website](https://github.com/lumose-health/website) - Lumose project website - lumose.org
-- [lumose-health/.github](https://github.com/lumose-health/.github) - Organization profile and default community health files
-- [lumose-health/lumose](https://github.com/lumose-health/lumose) - Because no one should manage diabetes alone 💙 -->
+- [lumose-health/.github](https://github.com/lumose-health/.github) - Organization profile and default community health files -->
 
 ## 🌱 My latest projects
 
@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
-- [Add persistent encryption keys for model credentials](https://github.com/homelab-0/nyctr/pull/77) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
-- [Prepare Nyctr self-service infrastructure wiring](https://github.com/jlengelbrecht/prox-ops/pull/2197) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [Update Nyctr to v0.1.0-alpha.7](https://github.com/jlengelbrecht/prox-ops/pull/2192) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [Prepare v0.1.0-alpha.7 with member site requests and upgrade notes](https://github.com/homelab-0/nyctr/pull/76) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
-- [Let members ask about a site that did not open](https://github.com/homelab-0/nyctr/pull/75) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
+- [fix(instructions): keep writes inside the project and never lose an edit](https://github.com/homelab-0/agent-flow-kit/pull/228) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix: route rules hold for pins, symlinks, subfolders and --repo](https://github.com/homelab-0/agent-flow-kit/pull/227) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [feat: install script, and afk update for it](https://github.com/homelab-0/agent-flow-kit/pull/226) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [feat: one set of project instructions](https://github.com/homelab-0/agent-flow-kit/pull/225) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [feat: route rules](https://github.com/homelab-0/agent-flow-kit/pull/224) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
@@ -109,4 +109,4 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 - [Doezer/Questarr](https://github.com/Doezer/Questarr) - Questarr is an *Arr-inspired game manager that helps you discover, track, and automatically download the games you want.
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) - Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
