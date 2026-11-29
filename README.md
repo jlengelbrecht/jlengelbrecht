@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat(mcp): afk mcp add, and token loading in the MCP guide](https://github.com/homelab-0/agent-flow-kit/pull/240) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [feat: served calls that edit work in a worktree of their own](https://github.com/homelab-0/agent-flow-kit/pull/239) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(tui): /switch carries a conversation to another CLI with a handoff note](https://github.com/homelab-0/agent-flow-kit/pull/238) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [docs: bring the README and docs up to date with what has shipped](https://github.com/homelab-0/agent-flow-kit/pull/237) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: a spent plan&#39;s extra usage is a last-resort route](https://github.com/homelab-0/agent-flow-kit/pull/236) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat(serve): embeddings, passed on to a local engine](https://github.com/homelab-0/agent-flow-kit/pull/235) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(serve): calls with no folder can&#39;t read your files](https://github.com/homelab-0/agent-flow-kit/pull/234) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
