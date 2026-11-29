@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [docs: bring the README and docs up to date with what has shipped](https://github.com/homelab-0/agent-flow-kit/pull/237) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [feat: a spent plan&#39;s extra usage is a last-resort route](https://github.com/homelab-0/agent-flow-kit/pull/236) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(serve): embeddings, passed on to a local engine](https://github.com/homelab-0/agent-flow-kit/pull/235) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(serve): calls with no folder can&#39;t read your files](https://github.com/homelab-0/agent-flow-kit/pull/234) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: afk harness add installs a CLI the way its vendor says to](https://github.com/homelab-0/agent-flow-kit/pull/233) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat: a CLI that runs on an API key is a pay-per-token route](https://github.com/homelab-0/agent-flow-kit/pull/232) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(tui): the copilot row shows the GitHub Copilot mark](https://github.com/homelab-0/agent-flow-kit/pull/231) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
