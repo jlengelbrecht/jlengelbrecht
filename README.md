@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat: /second, a read-only review from another vendor](https://github.com/homelab-0/agent-flow-kit/pull/246) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(codex): MCP tool calls work in ask and auto; long steps wrap](https://github.com/homelab-0/agent-flow-kit/pull/244) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: afk race, the same task on two vendors at once](https://github.com/homelab-0/agent-flow-kit/pull/243) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix: afk update runs the mise upgrade itself](https://github.com/homelab-0/agent-flow-kit/pull/241) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(mcp): op:// tokens through an MCP bridge, and afk mcp add](https://github.com/homelab-0/agent-flow-kit/pull/240) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat: served calls that edit work in a worktree of their own](https://github.com/homelab-0/agent-flow-kit/pull/239) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
