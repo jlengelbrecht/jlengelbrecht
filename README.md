@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat(bg): afk queue and per-plan limits on unattended runs](https://github.com/homelab-0/agent-flow-kit/pull/256) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(mcp): remove the 1Password MCP bridge](https://github.com/homelab-0/agent-flow-kit/pull/255) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(bg): background runs with afk bg](https://github.com/homelab-0/agent-flow-kit/pull/254) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(serve): tool calling through afk serve](https://github.com/homelab-0/agent-flow-kit/pull/253) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: afk acp, AFK as an agent for editors that speak ACP](https://github.com/homelab-0/agent-flow-kit/pull/252) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat: afk mcp serve, AFK as an MCP server for the CLI you are in](https://github.com/homelab-0/agent-flow-kit/pull/251) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
