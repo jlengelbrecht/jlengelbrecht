@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat: conversations in AFK, with follow-ups on the same CLI session](https://github.com/homelab-0/agent-flow-kit/pull/230) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(alerts): no guessed windows, stale figures or lost alerts](https://github.com/homelab-0/agent-flow-kit/pull/229) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(instructions): keep writes inside the project and never lose an edit](https://github.com/homelab-0/agent-flow-kit/pull/228) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix: route rules hold for pins, symlinks, subfolders and --repo](https://github.com/homelab-0/agent-flow-kit/pull/227) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat: install script, and afk update for it](https://github.com/homelab-0/agent-flow-kit/pull/226) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat: one set of project instructions](https://github.com/homelab-0/agent-flow-kit/pull/225) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
