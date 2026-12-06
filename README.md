@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [Check Talos installer manifests before version bumps merge](https://github.com/jlengelbrecht/prox-ops/pull/2307) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [Enroll k8s-work-8 in the Talos upgrade plan](https://github.com/jlengelbrecht/prox-ops/pull/2306) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [Manage the AMD worker with the Talos Secure Boot installer](https://github.com/jlengelbrecht/prox-ops/pull/2305) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(local): install, update, start and stop Ollama and llama.cpp](https://github.com/homelab-0/agent-flow-kit/pull/349) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(netboot): use the PXE HTTP document root](https://github.com/jlengelbrecht/prox-ops/pull/2304) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [fix(netboot): add temporary AMD Talos LAN fallback](https://github.com/jlengelbrecht/prox-ops/pull/2303) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 
 ## ⭐ Recent Stars
 
