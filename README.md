@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [Benchmark Qwen4 Strata Balanced and Ultra on k8s-work-8](https://github.com/jlengelbrecht/prox-ops/pull/2310) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [Expose the RX 7900 XTX to Kubernetes on k8s-work-8](https://github.com/jlengelbrecht/prox-ops/pull/2308) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [Check Talos installer manifests before version bumps merge](https://github.com/jlengelbrecht/prox-ops/pull/2307) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [Enroll k8s-work-8 in the Talos upgrade plan](https://github.com/jlengelbrecht/prox-ops/pull/2306) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [Manage the AMD worker with the Talos Secure Boot installer](https://github.com/jlengelbrecht/prox-ops/pull/2305) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [feat(local): install, update, start and stop Ollama and llama.cpp](https://github.com/homelab-0/agent-flow-kit/pull/349) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
