@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat(local): show which models fit this machine, from the Local AI registry&#39;s recipes](https://github.com/homelab-0/agent-flow-kit/pull/348) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(local): show when the machine was read, and fit This machine on narrow screens](https://github.com/homelab-0/agent-flow-kit/pull/347) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(local): read this machine&#39;s hardware for local models](https://github.com/homelab-0/agent-flow-kit/pull/345) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix: remaining caches follow AFK_CONFIG, Claude answer mode without plan mode](https://github.com/homelab-0/agent-flow-kit/pull/344) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(serve): answer-only Codex runs save no session](https://github.com/homelab-0/agent-flow-kit/pull/343) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix: usage display, afk harness sign-in words, MCP cursor, Codex 0.174 answer mode](https://github.com/homelab-0/agent-flow-kit/pull/342) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
