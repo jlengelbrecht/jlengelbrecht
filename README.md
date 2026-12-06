@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat(local): read this machine&#39;s hardware for local models](https://github.com/homelab-0/agent-flow-kit/pull/345) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix: remaining caches follow AFK_CONFIG, Claude answer mode without plan mode](https://github.com/homelab-0/agent-flow-kit/pull/344) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(serve): answer-only Codex runs save no session](https://github.com/homelab-0/agent-flow-kit/pull/343) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix: usage display, afk harness sign-in words, MCP cursor, Codex 0.174 answer mode](https://github.com/homelab-0/agent-flow-kit/pull/342) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [docs: afk host, insights, safety and assist in the CLI reference](https://github.com/homelab-0/agent-flow-kit/pull/341) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(agy): one-shot ask and read-only no longer edit files or write a plan](https://github.com/homelab-0/agent-flow-kit/pull/340) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
