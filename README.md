@@ -81,8 +81,8 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 👷 Check out what I'm currently working on
 
-- [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
 - [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops) - Proxmox-native Talos K8s—Flux GitOps, Terraform, Ceph, and multi-VLAN wizardry 🧙‍♂️
+- [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
 - [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
 - [lumose-health/website](https://github.com/lumose-health/website) - Lumose project website - lumose.org
 - [lumose-health/.github](https://github.com/lumose-health/.github) - Organization profile and default community health files -->
