@@ -97,16 +97,16 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
-- [feat(bg): afk queue and per-plan limits on unattended runs](https://github.com/homelab-0/agent-flow-kit/pull/256) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(mcp): remove the 1Password MCP bridge](https://github.com/homelab-0/agent-flow-kit/pull/255) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat(bg): background runs with afk bg](https://github.com/homelab-0/agent-flow-kit/pull/254) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat(serve): tool calling through afk serve](https://github.com/homelab-0/agent-flow-kit/pull/253) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat: afk acp, AFK as an agent for editors that speak ACP](https://github.com/homelab-0/agent-flow-kit/pull/252) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix: remaining caches follow AFK_CONFIG, Claude answer mode without plan mode](https://github.com/homelab-0/agent-flow-kit/pull/344) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(serve): answer-only Codex runs save no session](https://github.com/homelab-0/agent-flow-kit/pull/343) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix: usage display, afk harness sign-in words, MCP cursor, Codex 0.174 answer mode](https://github.com/homelab-0/agent-flow-kit/pull/342) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [docs: afk host, insights, safety and assist in the CLI reference](https://github.com/homelab-0/agent-flow-kit/pull/341) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(agy): one-shot ask and read-only no longer edit files or write a plan](https://github.com/homelab-0/agent-flow-kit/pull/340) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
+- [TheWoomy27/steelseries-gg-linux](https://github.com/TheWoomy27/steelseries-gg-linux) - Run SteelSeries GG on Linux: Engine, Sonar, Moments, Prism and GameSense, using the official client.
+- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+- [0xSero/omarchy-local-ai](https://github.com/0xSero/omarchy-local-ai) - Local AI for Omarchy: the model validated for your GPU, one button on the bar. Start serves it, any coding agent opens on it, one click shares it on your tailnet.
+- [oomol-lab/open-flow](https://github.com/oomol-lab/open-flow) - A self-hostable workflow automation platform designed for AI agents.
 - [zortos293/Lichii](https://github.com/zortos293/Lichii) - VERY experimental Nintendo Switch 2 emulator
-- [Doezer/Questarr](https://github.com/Doezer/Questarr) - Questarr is an *Arr-inspired game manager that helps you discover, track, and automatically download the games you want.
-- [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) - Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
-- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
