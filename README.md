@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat(local): install, update, start and stop Ollama and llama.cpp](https://github.com/homelab-0/agent-flow-kit/pull/349) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(netboot): use the PXE HTTP document root](https://github.com/jlengelbrecht/prox-ops/pull/2304) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [fix(netboot): add temporary AMD Talos LAN fallback](https://github.com/jlengelbrecht/prox-ops/pull/2303) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(local): show which models fit this machine, from the Local AI registry&#39;s recipes](https://github.com/homelab-0/agent-flow-kit/pull/348) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(local): show when the machine was read, and fit This machine on narrow screens](https://github.com/homelab-0/agent-flow-kit/pull/347) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat(local): read this machine&#39;s hardware for local models](https://github.com/homelab-0/agent-flow-kit/pull/345) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
