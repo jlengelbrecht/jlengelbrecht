@@ -81,8 +81,8 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 👷 Check out what I'm currently working on
 
-- [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
 - [homelab-0/open-approval](https://github.com/homelab-0/open-approval) - the AI approval system you have been looking for
+- [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
 - [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops) - Proxmox-native Talos K8s—Flux GitOps, Terraform, Ceph, and multi-VLAN wizardry 🧙‍♂️
 - [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
 - [lumose-health/website](https://github.com/lumose-health/website) - Lumose project website - lumose.org -->
@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [chore: promote develop to main](https://github.com/lumose-health/lumose/pull/1078) on [lumose-health/lumose](https://github.com/lumose-health/lumose)
 - [fix(mcp): update retained jobs before signaling completion](https://github.com/homelab-0/agent-flow-kit/pull/385) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [ci(release): verify signed downloads before publishing to npm](https://github.com/homelab-0/agent-flow-kit/pull/384) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(runs): trace saved composer turns across CLI switches and rollovers](https://github.com/homelab-0/agent-flow-kit/pull/382) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(queue): share plan start and concurrency limits across headless runs](https://github.com/homelab-0/agent-flow-kit/pull/381) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat(serve): add direct inference for agent loops with scoped keys](https://github.com/homelab-0/agent-flow-kit/pull/380) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
