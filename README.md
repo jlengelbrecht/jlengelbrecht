@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [fix(serve): agent keys fit a tool loop and read every SSE stream](https://github.com/homelab-0/agent-flow-kit/pull/394) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(queue): shared plan slots survive PID reuse, stale locks and clock skew](https://github.com/homelab-0/agent-flow-kit/pull/393) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(runs): prove applies only the patch it checked, and always cleans up](https://github.com/homelab-0/agent-flow-kit/pull/392) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(race): detect check rewrites and bound log reads](https://github.com/homelab-0/agent-flow-kit/pull/391) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(runs): compare a trusted check before and after a patch](https://github.com/homelab-0/agent-flow-kit/pull/390) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(worktree): preserve existing branches and live worktrees on collisions](https://github.com/homelab-0/agent-flow-kit/pull/387) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [ci(release): verify a clean npm install after publication](https://github.com/homelab-0/agent-flow-kit/pull/386) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [chore: promote develop to main](https://github.com/lumose-health/lumose/pull/1078) on [lumose-health/lumose](https://github.com/lumose-health/lumose)
 
 ## ⭐ Recent Stars
 
