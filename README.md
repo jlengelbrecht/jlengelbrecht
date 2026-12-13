@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [fix(deps): clear OSV advisories in the API, web and connect-helper lockfiles](https://github.com/lumose-health/lumose/pull/1077) on [lumose-health/lumose](https://github.com/lumose-health/lumose)
 - [Rule combining and Review Requirements](https://github.com/homelab-0/open-approval/pull/47) on [homelab-0/open-approval](https://github.com/homelab-0/open-approval)
 - [Grant shapes, Permission ceilings and floors](https://github.com/homelab-0/open-approval/pull/46) on [homelab-0/open-approval](https://github.com/homelab-0/open-approval)
 - [feat: remote sign-in from the web UI, the TUI and afk harness login --remote](https://github.com/homelab-0/agent-flow-kit/pull/379) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [Policy loading, versioning and reload](https://github.com/homelab-0/open-approval/pull/45) on [homelab-0/open-approval](https://github.com/homelab-0/open-approval)
-- [fix(hermes): connect switches on a server saved off, refuses --dir with answer mode](https://github.com/homelab-0/agent-flow-kit/pull/378) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
