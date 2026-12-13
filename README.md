@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [fix(race): detect check rewrites and bound log reads](https://github.com/homelab-0/agent-flow-kit/pull/391) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [feat(runs): compare a trusted check before and after a patch](https://github.com/homelab-0/agent-flow-kit/pull/390) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(worktree): preserve existing branches and live worktrees on collisions](https://github.com/homelab-0/agent-flow-kit/pull/387) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [ci(release): verify a clean npm install after publication](https://github.com/homelab-0/agent-flow-kit/pull/386) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [chore: promote develop to main](https://github.com/lumose-health/lumose/pull/1078) on [lumose-health/lumose](https://github.com/lumose-health/lumose)
-- [fix(mcp): update retained jobs before signaling completion](https://github.com/homelab-0/agent-flow-kit/pull/385) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [ci(release): verify signed downloads before publishing to npm](https://github.com/homelab-0/agent-flow-kit/pull/384) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat(runs): trace saved composer turns across CLI switches and rollovers](https://github.com/homelab-0/agent-flow-kit/pull/382) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
