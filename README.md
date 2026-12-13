@@ -81,11 +81,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 👷 Check out what I'm currently working on
 
+- [homelab-0/open-approval](https://github.com/homelab-0/open-approval) - the AI approval system you have been looking for
 - [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
 - [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops) - Proxmox-native Talos K8s—Flux GitOps, Terraform, Ceph, and multi-VLAN wizardry 🧙‍♂️
 - [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
-- [lumose-health/website](https://github.com/lumose-health/website) - Lumose project website - lumose.org
-- [lumose-health/.github](https://github.com/lumose-health/.github) - Organization profile and default community health files -->
+- [lumose-health/website](https://github.com/lumose-health/website) - Lumose project website - lumose.org -->
 
 ## 🌱 My latest projects
 
@@ -97,16 +97,16 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
-- [feat(local): pull models into Ollama and llama.cpp and check they fit](https://github.com/homelab-0/agent-flow-kit/pull/350) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(qwen4): restore Strata download egress](https://github.com/jlengelbrecht/prox-ops/pull/2311) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [Benchmark Qwen4 Strata Balanced and Ultra on k8s-work-8](https://github.com/jlengelbrecht/prox-ops/pull/2310) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [Expose the RX 7900 XTX to Kubernetes on k8s-work-8](https://github.com/jlengelbrecht/prox-ops/pull/2308) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [Check Talos installer manifests before version bumps merge](https://github.com/jlengelbrecht/prox-ops/pull/2307) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
+- [Grant shapes, Permission ceilings and floors](https://github.com/homelab-0/open-approval/pull/46) on [homelab-0/open-approval](https://github.com/homelab-0/open-approval)
+- [feat: remote sign-in from the web UI, the TUI and afk harness login --remote](https://github.com/homelab-0/agent-flow-kit/pull/379) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [Policy loading, versioning and reload](https://github.com/homelab-0/open-approval/pull/45) on [homelab-0/open-approval](https://github.com/homelab-0/open-approval)
+- [fix(hermes): connect switches on a server saved off, refuses --dir with answer mode](https://github.com/homelab-0/agent-flow-kit/pull/378) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [Approve &#34;Just this call&#34; and dispatch it exactly once](https://github.com/homelab-0/open-approval/pull/44) on [homelab-0/open-approval](https://github.com/homelab-0/open-approval)
 
 ## ⭐ Recent Stars
 
+- [turnstonelabs/turnstone](https://github.com/turnstonelabs/turnstone) - 
 - [TheWoomy27/steelseries-gg-linux](https://github.com/TheWoomy27/steelseries-gg-linux) - Run SteelSeries GG on Linux: Engine, Sonar, Moments, Prism and GameSense, using the official client.
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 - [0xSero/omarchy-local-ai](https://github.com/0xSero/omarchy-local-ai) - Local AI for Omarchy: the model validated for your GPU, one button on the bar. Start serves it, any coding agent opens on it, one click shares it on your tailnet.
 - [oomol-lab/open-flow](https://github.com/oomol-lab/open-flow) - A self-hostable workflow automation platform designed for AI agents.
-- [zortos293/Lichii](https://github.com/zortos293/Lichii) - VERY experimental Nintendo Switch 2 emulator
