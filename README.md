@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [test(loki): establish an unrelated-client TCP baseline](https://github.com/jlengelbrecht/prox-ops/pull/2478) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(loki): monitor outgoing pod logs for possible secret exposure](https://github.com/jlengelbrecht/prox-ops/pull/2477) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [fix(loki): minimize Entra Connect API logs before ingestion](https://github.com/jlengelbrecht/prox-ops/pull/2476) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [fix(loki): limit credential-bearing URLs and minimize connector logs at collection](https://github.com/jlengelbrecht/prox-ops/pull/2475) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(siem): monitor Open Connector and 1Password Connect with aggregate counts only](https://github.com/jlengelbrecht/prox-ops/pull/2474) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [feat(siem): alert on missed Warpgate OpenBao reauthentication](https://github.com/jlengelbrecht/prox-ops/pull/2473) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 
 ## ⭐ Recent Stars
 
