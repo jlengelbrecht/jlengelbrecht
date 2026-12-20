@@ -105,8 +105,8 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## ⭐ Recent Stars
 
+- [socfortress/CoPilot](https://github.com/socfortress/CoPilot) - SOCFortress CoPilot
 - [turnstonelabs/turnstone](https://github.com/turnstonelabs/turnstone) - 
 - [TheWoomy27/steelseries-gg-linux](https://github.com/TheWoomy27/steelseries-gg-linux) - Run SteelSeries GG on Linux: Engine, Sonar, Moments, Prism and GameSense, using the official client.
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 - [0xSero/omarchy-local-ai](https://github.com/0xSero/omarchy-local-ai) - Local AI for Omarchy: the model validated for your GPU, one button on the bar. Start serves it, any coding agent opens on it, one click shares it on your tailnet.
-- [oomol-lab/open-flow](https://github.com/oomol-lab/open-flow) - A self-hostable workflow automation platform designed for AI agents.
