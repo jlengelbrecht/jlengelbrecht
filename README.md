@@ -81,11 +81,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 👷 Check out what I'm currently working on
 
-- [homelab-0/open-approval](https://github.com/homelab-0/open-approval) - the AI approval system you have been looking for
-- [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
-- [lumose-health/lumose](https://github.com/lumose-health/lumose) - Because no one should manage diabetes alone 💙
 - [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops) - Proxmox-native Talos K8s—Flux GitOps, Terraform, Ceph, and multi-VLAN wizardry 🧙‍♂️
-- [homelab-0/nyctr](https://github.com/homelab-0/nyctr) -  -->
+- [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
+- [homelab-0/open-approval](https://github.com/homelab-0/open-approval) - the AI approval system you have been looking for
+- [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
+- [lumose-health/lumose](https://github.com/lumose-health/lumose) - Because no one should manage diabetes alone 💙 -->
 
 ## 🌱 My latest projects
 
@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
-- [fix(serve): agent keys fit a tool loop and read every SSE stream](https://github.com/homelab-0/agent-flow-kit/pull/394) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(queue): shared plan slots survive PID reuse, stale locks and clock skew](https://github.com/homelab-0/agent-flow-kit/pull/393) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(runs): prove applies only the patch it checked, and always cleans up](https://github.com/homelab-0/agent-flow-kit/pull/392) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(race): detect check rewrites and bound log reads](https://github.com/homelab-0/agent-flow-kit/pull/391) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [feat(runs): compare a trusted check before and after a patch](https://github.com/homelab-0/agent-flow-kit/pull/390) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [feat(tetragon): deny exact containerd socket paths in Sonarr](https://github.com/jlengelbrecht/prox-ops/pull/2463) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
+- [feat(tetragon): restore the Sonarr socket monitor after removal rehearsal](https://github.com/jlengelbrecht/prox-ops/pull/2462) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
+- [test(tetragon): verify removal of the single-probe Sonarr monitor](https://github.com/jlengelbrecht/prox-ops/pull/2461) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
+- [feat(tetragon): monitor Sonarr socket connections with a single kprobe](https://github.com/jlengelbrecht/prox-ops/pull/2460) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
+- [test(tetragon): rehearse removal of the Sonarr socket monitor](https://github.com/jlengelbrecht/prox-ops/pull/2459) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 
 ## ⭐ Recent Stars
 
