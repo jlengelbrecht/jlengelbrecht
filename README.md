@@ -82,9 +82,9 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 ## 👷 Check out what I'm currently working on
 
 - [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops) - Proxmox-native Talos K8s—Flux GitOps, Terraform, Ceph, and multi-VLAN wizardry 🧙‍♂️
+- [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
 - [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
 - [homelab-0/open-approval](https://github.com/homelab-0/open-approval) - the AI approval system you have been looking for
-- [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
 - [lumose-health/lumose](https://github.com/lumose-health/lumose) - Because no one should manage diabetes alone 💙 -->
 
 ## 🌱 My latest projects
