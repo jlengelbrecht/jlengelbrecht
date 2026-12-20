@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [Align saved-key wording and add key buttons to Notices](https://github.com/homelab-0/nyctr/pull/115) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
 - [Release v0.1.0-alpha.8](https://github.com/homelab-0/nyctr/pull/114) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
 - [Make the key right after Forget and word the saved-key rows](https://github.com/homelab-0/nyctr/pull/113) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
 - [Polish wording and docs found in the alpha.8 pass](https://github.com/homelab-0/nyctr/pull/112) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
 - [Keep a SQLite migration in one transaction](https://github.com/homelab-0/nyctr/pull/111) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
-- [chore(loki): remove temporary ingress verification resources](https://github.com/jlengelbrecht/prox-ops/pull/2480) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 
 ## ⭐ Recent Stars
 
