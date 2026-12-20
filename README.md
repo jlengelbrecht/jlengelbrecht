@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat(siem): alert on missed Warpgate OpenBao reauthentication](https://github.com/jlengelbrecht/prox-ops/pull/2473) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(siem): forward paired OpenBao audit outcomes to Wazuh](https://github.com/jlengelbrecht/prox-ops/pull/2472) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(siem): forward selected Authentik and Warpgate audit outcomes to Wazuh](https://github.com/jlengelbrecht/prox-ops/pull/2471) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(siem): forward Tetragon socket and exec guard matches to Wazuh](https://github.com/jlengelbrecht/prox-ops/pull/2470) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(tetragon): enforce media runtime guards and alert on coverage gaps](https://github.com/jlengelbrecht/prox-ops/pull/2469) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [feat(tetragon): monitor runtime guard compatibility across media](https://github.com/jlengelbrecht/prox-ops/pull/2468) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 
 ## ⭐ Recent Stars
 
