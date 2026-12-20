@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [test(siem): map INF-01 identity sources and exercise synthetic access events](https://github.com/jlengelbrecht/prox-ops/pull/2471) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(siem): forward Tetragon socket and exec guard matches to Wazuh](https://github.com/jlengelbrecht/prox-ops/pull/2470) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(tetragon): enforce media runtime guards and alert on coverage gaps](https://github.com/jlengelbrecht/prox-ops/pull/2469) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(tetragon): monitor runtime guard compatibility across media](https://github.com/jlengelbrecht/prox-ops/pull/2468) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(tetragon): preload the Sonarr socket guard on Linux workers](https://github.com/jlengelbrecht/prox-ops/pull/2467) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [feat(observability): alert on missing Sonarr socket attachments after moves](https://github.com/jlengelbrecht/prox-ops/pull/2466) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 
 ## ⭐ Recent Stars
 
