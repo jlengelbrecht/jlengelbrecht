@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [feat(tetragon): monitor runtime guard compatibility across media](https://github.com/jlengelbrecht/prox-ops/pull/2468) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(tetragon): preload the Sonarr socket guard on Linux workers](https://github.com/jlengelbrecht/prox-ops/pull/2467) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(observability): alert on missing Sonarr socket attachments after moves](https://github.com/jlengelbrecht/prox-ops/pull/2466) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [test(tetragon): prune the temporary Sonarr socket preview](https://github.com/jlengelbrecht/prox-ops/pull/2465) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [test(tetragon): monitor Sonarr socket compatibility on remaining workers](https://github.com/jlengelbrecht/prox-ops/pull/2464) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [feat(tetragon): deny exact containerd socket paths in Sonarr](https://github.com/jlengelbrecht/prox-ops/pull/2463) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 
 ## ⭐ Recent Stars
 
