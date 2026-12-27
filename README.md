@@ -81,10 +81,10 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 👷 Check out what I'm currently working on
 
-- [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops) - Proxmox-native Talos K8s—Flux GitOps, Terraform, Ceph, and multi-VLAN wizardry 🧙‍♂️
-- [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
 - [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit) - 
 - [homelab-0/open-approval](https://github.com/homelab-0/open-approval) - the AI approval system you have been looking for
+- [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops) - Proxmox-native Talos K8s—Flux GitOps, Terraform, Ceph, and multi-VLAN wizardry 🧙‍♂️
+- [homelab-0/nyctr](https://github.com/homelab-0/nyctr) - 
 - [lumose-health/lumose](https://github.com/lumose-health/lumose) - Because no one should manage diabetes alone 💙 -->
 
 ## 🌱 My latest projects
@@ -97,16 +97,16 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
-- [Make Forget refuse where Nyctr could not keep a key](https://github.com/homelab-0/nyctr/pull/116) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
-- [feat(siem): stage an isolated CoPilot console pilot with Flux suspended](https://github.com/jlengelbrecht/prox-ops/pull/2482) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
-- [Align saved-key wording and add key buttons to Notices](https://github.com/homelab-0/nyctr/pull/115) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
-- [Release v0.1.0-alpha.8](https://github.com/homelab-0/nyctr/pull/114) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
-- [Make the key right after Forget and word the saved-key rows](https://github.com/homelab-0/nyctr/pull/113) on [homelab-0/nyctr](https://github.com/homelab-0/nyctr)
+- [feat(pilot): open the voice panel on Sway and Hyprland](https://github.com/homelab-0/agent-flow-kit/pull/602) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(pilot): keep an earlier phrase from hiding a spoken Stop](https://github.com/homelab-0/agent-flow-kit/pull/601) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(pilot): explain why the browser or recorder could not start](https://github.com/homelab-0/agent-flow-kit/pull/600) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [test(pilot): check failures while the session closes](https://github.com/homelab-0/agent-flow-kit/pull/599) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(pilot): remember which Stop was heard during a readback](https://github.com/homelab-0/agent-flow-kit/pull/598) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [socfortress/CoPilot](https://github.com/socfortress/CoPilot) - SOCFortress CoPilot
 - [turnstonelabs/turnstone](https://github.com/turnstonelabs/turnstone) - 
 - [TheWoomy27/steelseries-gg-linux](https://github.com/TheWoomy27/steelseries-gg-linux) - Run SteelSeries GG on Linux: Engine, Sonar, Moments, Prism and GameSense, using the official client.
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-- [0xSero/omarchy-local-ai](https://github.com/0xSero/omarchy-local-ai) - Local AI for Omarchy: the model validated for your GPU, one button on the bar. Start serves it, any coding agent opens on it, one click shares it on your tailnet.
