@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [fix(pilot): restrict crash dumps before a voice session](https://github.com/homelab-0/agent-flow-kit/pull/604) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
+- [fix(pilot): keep the browser cleanup warning until the panel closes](https://github.com/homelab-0/agent-flow-kit/pull/603) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [feat(pilot): open the voice panel on Sway and Hyprland](https://github.com/homelab-0/agent-flow-kit/pull/602) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(pilot): keep an earlier phrase from hiding a spoken Stop](https://github.com/homelab-0/agent-flow-kit/pull/601) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(pilot): explain why the browser or recorder could not start](https://github.com/homelab-0/agent-flow-kit/pull/600) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [test(pilot): check failures while the session closes](https://github.com/homelab-0/agent-flow-kit/pull/599) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(pilot): remember which Stop was heard during a readback](https://github.com/homelab-0/agent-flow-kit/pull/598) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
