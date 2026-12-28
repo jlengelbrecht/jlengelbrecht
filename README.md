@@ -97,11 +97,11 @@ I'm a DevOps engineer from the US who loves building automated, scalable solutio
 
 ## 🔨 My recent Pull Requests
 
+- [fix(cilium): stop k8s-work-8 from taking L2 announcement leases](https://github.com/jlengelbrecht/prox-ops/pull/2528) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [feat(database): guard PostgreSQL upgrades with verified backups and staged recovery](https://github.com/jlengelbrecht/prox-ops/pull/2526) on [jlengelbrecht/prox-ops](https://github.com/jlengelbrecht/prox-ops)
 - [docs(pilot): show how to run a supervised voice search](https://github.com/homelab-0/agent-flow-kit/pull/606) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(pilot): reject delayed presses in the next Stop key test](https://github.com/homelab-0/agent-flow-kit/pull/605) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 - [fix(pilot): restrict crash dumps before a voice session](https://github.com/homelab-0/agent-flow-kit/pull/604) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
-- [fix(pilot): keep the browser cleanup warning until the panel closes](https://github.com/homelab-0/agent-flow-kit/pull/603) on [homelab-0/agent-flow-kit](https://github.com/homelab-0/agent-flow-kit)
 
 ## ⭐ Recent Stars
 
